@@ -1107,7 +1107,7 @@ async def main_async(accounts: list[dict], map_code: str,
 DEFAULT_ACCOUNTS_FILE = os.path.join(
     os.path.dirname(os.path.abspath(__file__)), "accounts.json"
 )
-DEFAULT_MAP_CODE = "FREEFIRE675B266C7CE9716DDF05F1D18EC79BA5Q471"
+DEFAULT_MAP_CODE = "FREEFIRE7C526E6C050DBA20AE90DB05D36AD90FQ471"
 DEFAULT_REJOIN_DELAY = 5.0
 DEFAULT_MATCH_LIFETIME = 320.0
 
